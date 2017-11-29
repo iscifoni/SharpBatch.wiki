@@ -29,7 +29,7 @@ public class Class1Batch
 2. Using Batch attribute : Class decorated with [Batch] attribute is managed as a Batch class
 
 ```
-[Batch("Pippo")]
+[Batch()]
 public class AttributeTest
 {
     [BatchAction("vai")]
