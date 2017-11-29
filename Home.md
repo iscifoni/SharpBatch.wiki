@@ -33,7 +33,7 @@ public class Class1Batch
 [Batch()]
 public class AttributeTest
 {
-    [BatchAction("vai")]
+    [BatchAction()]
     public string go()
     {
         return "Started";
