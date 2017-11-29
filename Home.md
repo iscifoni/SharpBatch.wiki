@@ -1,6 +1,7 @@
 Welcome to the SharpBatch wiki!
 
 SharpBatch is a framework who help you to create and manage batch process.
+SharpBatch is a collectioin of package developped on Netstandard2.0, each package is a module.
 
 ## Define Batch
 SharpBatch identify a clas as a batch on 3 mode
@@ -84,6 +85,13 @@ the [command] is the command who SharpBatch will do execute, it could be countai
 
 Exec command start Batch action identified by url.
 Status command response the execution batch status, this is useful for Action marked async.
+
+## Serialization
+On SharpBatch, developper can cofigure serialization system to use on response fase. Default configuration for serialization is Json, but can be cofigured other serialization system. You can choice between
+
+*  SharpBatch.Serialization.Json
+*  SharpBatch.Serialization.Xml
+*  SharpBatch.Serialization.DataContract
 
 ## Tracking
 
