@@ -1,2 +1,2 @@
-1. [Home](Home.md)
+1. [Home](Home)
 2. Define Batch
