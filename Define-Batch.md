@@ -1,4 +1,3 @@
-## Define Batch
 SharpBatch identify a clas as a batch on 3 mode
 1. Using POCO : Class name who end with Batch is manage as a Batch class
 
