@@ -2,5 +2,4 @@
 2. [Define Batch](Define-batch)
 3. [Configure Sharp Batch](Configure-SharpBatch-In-a-Project)
 4. [Serialization](Serialization)
-5. [Tracking](Tracking)
- 1.  [Tracking Memory]()
+5. [Tracking](Tracking) 1.  [Tracking Memory]()
