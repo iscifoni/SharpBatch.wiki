@@ -1,3 +1,5 @@
 1. [Home](Home)
 2. [Define Batch](Define-batch)
 3. [Configure Sharp Batch](Configure-SharpBatch-In-a-Project)
+4. [Serialization](Serialization)
+5. [Tracking](Tracking)
