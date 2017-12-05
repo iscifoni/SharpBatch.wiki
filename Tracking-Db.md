@@ -3,9 +3,7 @@ This Tracking system use entity framework to connect on database, it is compatib
 
 You can confgiure Tracking Db on a startup class using AddSharpBatchTrackingDB extention method, it require a parameter as  database connection string.
 
-
-'''
-public void ConfigureServices(IServiceCollection services)
+`public void ConfigureServices(IServiceCollection services)
 {
     // Setup a bit more localization.
     services.AddTransient<ISharpBatchTracking, TrackingMemory>();
@@ -19,6 +17,4 @@ public void ConfigureServices(IServiceCollection services)
         
     services.AddMvc();
         
-}
-
-'''
+}`
