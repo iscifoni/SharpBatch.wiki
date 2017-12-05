@@ -22,7 +22,7 @@ public class TestBatch
 }
 ```
 
-and the web is cofigured on http://localhost:5000 address;
+and the web is configured on http://localhost:5000 address;
 the will be :
 
 http://localhost:5000/Batch/Test/Class2Method1
