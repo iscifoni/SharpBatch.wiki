@@ -39,7 +39,8 @@ public void Configure(IApplicationBuilder app,
 ```
 
 the middleware create a routing system for all the batch of the application and linked library.
-The template url is : http[s]://ServerName:ServerPort/Batch/[Command][/BatchName/BatchActionName]
+The template url is : 
+http[s]://ServerName:ServerPort/Batch/[Command][/BatchName/BatchActionName]
 
 the [command] is the command who SharpBatch will do execute, it could be countain
 
