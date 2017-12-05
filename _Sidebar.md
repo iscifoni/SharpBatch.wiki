@@ -2,7 +2,7 @@
 2. [Define Batch](Define-batch)
 3. [Configure Sharp Batch](Configure-SharpBatch-In-a-Project)
 4. [Manage Batch](Manage-Batch)
-    1. [Send Command to SharpBatch](Send-Command-To-Batch)
+    1. [Send Command to SharpBatch](Send-Command-ToBatch)
 5. [Serialization](Serialization)
     1. [Custom Serialization](Custom-Serialization)
 6. [Tracking](Tracking)
