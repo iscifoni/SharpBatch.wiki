@@ -2,7 +2,7 @@
 2. [Define Batch](Define-batch)
 3. [Configure Sharp Batch](Configure-SharpBatch-In-a-Project)
 4. [Serialization](Serialization)
-    1 [Custom Serialization](Custom-Serialization)
+    1. [Custom Serialization](Custom-Serialization)
 5. [Tracking](Tracking)
     1. [Tracking Memory](Tracking-Memory)
     2. [Tracking SQL Server](Tracking-Sql)
