@@ -25,7 +25,7 @@ public class TestBatch
 and the web is cofigured on http://localhost:5000 address;
 the will be :
 
-http;//localhost:5000/Batch/Test/Class2Method1
+http://localhost:5000/Batch/Test/Class2Method1
 
 On the example the batch not requre parameter so the querystring is not send.
 
@@ -43,7 +43,7 @@ public class TestBatch
 
 the url to execute batch will be this
 
-http;//localhost:5000/Batch/Exec/Test/Class2Method1?Param1=hellp
+http://localhost:5000/Batch/Exec/Test/Class2Method1?Param1=hellp
 
 The response is :
 
@@ -68,7 +68,7 @@ public class TestBatch
 
 the url to call is :
 
-http;//localhost:5000/Batch/Staus/?sessionid=45b6c453-543e-4430-b67a-16e31605bdb6
+http://localhost:5000/Batch/Staus/?sessionid=45b6c453-543e-4430-b67a-16e31605bdb6
 
 the response will be something like this : 
 
@@ -89,4 +89,4 @@ the response will be something like this :
 }
 ```
 
-Batch execution sessionId (45b6c453-543e-4430-b67a-16e31605bdb6) and TrackingModel zerialized
+Batch execution sessionId (45b6c453-543e-4430-b67a-16e31605bdb6) and TrackingModel serialized
