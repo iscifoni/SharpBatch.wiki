@@ -6,12 +6,7 @@ You can confgiure Tracking Db on a startup class using AddSharpBatchTrackingDB e
 ```
 public void ConfigureServices(IServiceCollection services)
 {
-    // Setup a bit more localization.
-    services.AddTransient<ISharpBatchTracking, TrackingMemory>();
-
-    //services.Configure<SkedulerSettings>(options => Configuration.GetSection("Skeduler").Bind(options));
-
-    // Add framework services.
+    // Add SharpBatch framework services.
     services
         .AddSharpBatch()
         .AddSharpBatchTrackingDB(Configuration.GetConnectionString("DefaultConnection"));
