@@ -4,3 +4,4 @@
 4. [Serialization](Serialization)
 5. [Tracking](Tracking)
     1. [Tracking Memory](Tracking-Memory)
+    2. [Tracking SQL Server](Tracking-Sql)
