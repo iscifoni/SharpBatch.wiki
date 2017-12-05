@@ -19,5 +19,4 @@ You can confgiure Tracking Db on a startup class using AddSharpBatchTrackingDB e
             services.AddMvc();
                 
         }
-
 '''
