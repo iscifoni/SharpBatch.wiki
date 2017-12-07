@@ -3,6 +3,9 @@
     1. [BaseBatch class](BaseBatch-Class)
     2. [Batch Configuration](Batch-Configuration)
     3. [Batch Attributes](Batch-Attributes)
+3. [Exception Management](Exception-Management)
+    1. Exception Attribute
+    2. BatchException
 3. [Configure Sharp Batch](Configure-SharpBatch-In-a-Project)
 4. [Manage Batch](Manage-Batch)
     1. [Send Command to SharpBatch](Send-Command-ToBatch)

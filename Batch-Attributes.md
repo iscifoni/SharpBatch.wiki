@@ -82,19 +82,45 @@ url mapped : http://localhost:5000/Batch/Exec/AttributeTest/Start
 All the method marked with NoBatchAction will not be use as a Batch action
 
 ## BatchConfig
-BatchConfig attribute is used to insert static configuration in a Configuration dictionary.
+BatchConfig attribute is used to insert static configuration in a Batch configuration dictionary.
 
 | Attribute | Description |
 | --- | --- |
 | BatchConfig(string name, object value) | define staticaly configuration item of a batch,  |
 
 ## BatchTimeOut
+BatchTimeOut attribute is used to configure the max execution time for each action execution. If BatchTimeOut attribute is configured on the Batch, all the Batch method inherits this configuration. If BatchTimeOut attribute is configured to Batch action only the action have timeout.
 
+If no BatchTimeOut is configured all action call not have max execution time.
 
-## Exception
+| Attribute | Description |
+| --- | --- |
+| BatchTimeOut(TimeSpan expireTo) | expireTo define max execution time for each action execution |
+
+## BatchException
+BatchException is a blank attribute, is use to identify attribute to start when exception if throw on Batch action execution
+
+More detail on [this](Exception-Management) page
 
 ## ResponseToFile
+
 
 ## ResponseToTracking
 
 ## BatchContext
+Batch context is used to identify Batch property to bind invokerContext data.
+
+InvokerContext is a context used to manage al action invoking.
+
+If you inherits from BaseBatch che BatchContext is already defined.
+
+```C#
+public class BaseBatch
+{
+    /// <summary>
+    /// The <see cref="ContextInvoker"/> of current execution.
+    /// </summary>
+    [BatchContext()]
+    public ContextInvoker BatchContext { get; set; }
+}
+```
