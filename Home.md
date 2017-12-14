@@ -1,4 +1,3 @@
 Welcome to the SharpBatch wiki!
 
-SharpBatch is a framework who help you to create and manage batch process.
-SharpBatch is a collectioin of package developped on Netstandard2.0, each package is a module.
+SharpBatch is a framework which helps to create and manage batch processes. It is a collection of packages implemented on top of .NET Standard 2.0 stack.
