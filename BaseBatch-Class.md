@@ -1,4 +1,4 @@
-To help developper SharpBatch is defined base class for a batch. The base class is named BaseBatch and define some usefull property and method to developp batch.
+To help developper SharpBatch define base class for a batch. The base class is named BaseBatch and define some usefull property and method to developp batch.
 
 ## Propery
 

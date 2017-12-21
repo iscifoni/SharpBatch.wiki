@@ -1,7 +1,7 @@
 
 
 ## Batch
-All the class marked with Batch attribute will be use as a Batch.
+All the class marked with Batch attribute will be identify as a Batch.
 
 | Attribute | Description |
 | --- | --- |
@@ -39,7 +39,7 @@ public class AttributeTest
 url mapped : http://localhost:5000/Batch/Exec/MyBatch/go
 
 ## NoBatch
-All the class marked with NoBAtch attribute will not be use as a Batch
+All the class marked with NoBAtch attribute will not be identify as a Batch
 
 | Attribute | Description |
 | --- | --- |
