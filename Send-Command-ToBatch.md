@@ -1,4 +1,4 @@
-Whe know who the only way to send command to SharpBatch is send HTTP Request to server url when SharpBatch is listening.
+The only way to send command to SharpBatch is by HTTP Request to server url when SharpBatch is listening.
 
 The available command are :
 
@@ -6,9 +6,9 @@ The available command are :
 * Status
 
 ## Exec command
-The Exec command send batch execution command, this command require some data.
+The Exec command calls batch execution command, this command require some data.
 
-In the url, you wil specify BatchName and BatchAction; on querystring you will specify parameter to pass to BatchAction if present.
+In the url, you must specify BatchName and BatchAction; on querystring you can specify parameters to pass to BatchAction if present.
 
 For example we need to call this batch.
 
@@ -27,7 +27,7 @@ the url to call will be :
 
 http://localhost:5000/Batch/Test/Class2Method1
 
-On the example the batch not require parameter so the querystring is not send.
+On the example the batch does not require parameter so the querystring is not send.
 
 But on this case
 
@@ -41,7 +41,7 @@ public class TestBatch
 }
 ```
 
-the method require a parameter named Param1, so the url to execute batch will be this
+the method requires a parameter named Param1, so the url to execute batch will be this
 
 http://localhost:5000/Batch/Exec/Test/Class2Method1?Param1=hello
 
@@ -49,9 +49,9 @@ The response will be :
 
 912a7bad-9eee-42eb-b4be-56922ee31ff3 - Class2Method1
 
-The response contain the SessionId of Batch execution ( 912a7bad-9eee-42eb-b4be-56922ee31ff3 ) and the response of Batch method (Class2Method1)
+The response contains the SessionId of Batch execution ( 912a7bad-9eee-42eb-b4be-56922ee31ff3 ) and the output of Batch method ("Class2Method1")
 
-For a long running method the best way is to define Async method, so you can't wait method execution.
+For a long running method the best way is to define Async method, so you do not have to wait method execution.
 
 ```C#
 public async Task<Person> Method4()
@@ -76,10 +76,10 @@ the response is
 
 `1487ee3d-c33f-4ff4-896c-5e299aa29c2f - Batch Started`
 
-The Batch execution sessionId (1487ee3d-c33f-4ff4-896c-5e299aa29c2f) and a standard message to report that the Batch as started. On this case the response vould be lose. You can send response on the tracking system or other output system like db, file or other. 
+The Batch execution sessionId (1487ee3d-c33f-4ff4-896c-5e299aa29c2f) and a standard message to report that the Batch as started. In this case the response could be lose. You can send response on the tracking system or other output system like db, file or other. 
 
 ## Status command
-The status command is used to request Batch execution status. The response is a serialization of Track of Batch execution.
+The status command is used to request Batch execution status. The response is a serialization  of Batch execution tracking.
 
 Using this Batch
 
@@ -116,4 +116,3 @@ the response will be something like this :
 }
 ```
 
-Batch execution sessionId (45b6c453-543e-4430-b67a-16e31605bdb6) and TrackingModel serialized
